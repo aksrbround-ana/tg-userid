@@ -1,0 +1,4 @@
+#!/bin/bash
+export APP_ID="36628198"
+export APP_HASH="cd256ecd260060007b104c3fd1042350"
+go run main.go -phone "+381628731096" @onlyapps_org
